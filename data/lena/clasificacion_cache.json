@@ -1456,5 +1456,41 @@
 "humedad_pct": 0,
 "seca": false,
 "_metodo": "claude"
+},
+"a4e1ce478a3ee75f": {
+"es_lena": true,
+"especie": "fresno",
+"kg": 1000,
+"formato": "palet",
+"humedad_pct": 18,
+"seca": true,
+"_metodo": "claude"
+},
+"0dbed9c56dcccf10": {
+"es_lena": true,
+"especie": "olivo",
+"kg": 350,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": false,
+"_metodo": "claude"
+},
+"d0792fc7beef46a7": {
+"es_lena": true,
+"especie": "encina",
+"kg": 350,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": true,
+"_metodo": "claude"
+},
+"5cfcf4c8a5b5b937": {
+"es_lena": true,
+"especie": "olivo",
+"kg": 600,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": false,
+"_metodo": "claude"
 }
 }

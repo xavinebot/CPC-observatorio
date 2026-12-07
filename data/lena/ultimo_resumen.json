@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-07",
  "stores_read": [
   "S1",
   "S2",
@@ -7,14 +7,14 @@
   "S4",
   "S6"
  ],
- "readings": 89,
+ "readings": 90,
  "con_reglas": 0,
  "motivo_reglas": "",
  "series": {
   "lena_palet_es": {
    "value": 0.4622,
    "stores": 3,
-   "refs": 45,
+   "refs": 46,
    "min": 0.2625,
    "max": 0.6633
   },
