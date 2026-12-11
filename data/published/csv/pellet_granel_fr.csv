@@ -3,7 +3,7 @@
 # Fuente: SDES, Conjoncture mensuelle de l'énergie (prix ménages bois, données CEEB) - https://www.statistiques.developpement-durable.gouv.fr/catalogue?page=datafile&datafileRid=0bf930dc-bfac-4e6f-a063-ec1774c6d029
 # Licencia: Licence Ouverte / Etalab 2.0 - https://www.etalab.gouv.fr/licence-ouverte-open-licence/
 # Cita obligatoria: Source : SDES, Conjoncture mensuelle de l'énergie (prix ménages bois, données CEEB), Licence Ouverte
-# Recopilado por Observatorio de precios de cristalesparachimeneas.es - generado 2026-12-10T18:55:46+00:00
+# Recopilado por Observatorio de precios de cristalesparachimeneas.es - generado 2026-12-11T20:05:21+00:00
 date,value
 2007-01-01,0.217949
 2007-04-01,0.20716
@@ -83,3 +83,4 @@ date,value
 2025-10-01,0.37046
 2026-01-01,0.38271
 2026-04-01,0.38768
+2026-07-01,0.39714
