@@ -1492,5 +1492,32 @@
 "humedad_pct": 0,
 "seca": false,
 "_metodo": "claude"
+},
+"cb8efadf6f692387": {
+"es_lena": true,
+"especie": "olivo",
+"kg": 350,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": false,
+"_metodo": "claude"
+},
+"249a92f88d425324": {
+"es_lena": true,
+"especie": "encina",
+"kg": 350,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": true,
+"_metodo": "claude"
+},
+"d6d8da35b54674f5": {
+"es_lena": true,
+"especie": "olivo",
+"kg": 600,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": false,
+"_metodo": "claude"
 }
 }
