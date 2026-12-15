@@ -64,6 +64,22 @@
    "antes": 190.7,
    "despues": 190.3,
    "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-15",
+   "serie": "pellet_granel_at",
+   "dato": "2026-06-01",
+   "antes": 0.4148,
+   "despues": 0.3883,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-15",
+   "serie": "pellet_granel_at",
+   "dato": "2026-10-01",
+   "antes": 0.4459,
+   "despues": 0.4453,
+   "motivo": "revision_fuente"
   }
  ]
 }
