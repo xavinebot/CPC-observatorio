@@ -3,7 +3,7 @@
 # Fuente: Eurostat, Comercio exterior de la UE (Comext) - https://ec.europa.eu/eurostat/web/international-trade-in-goods/database
 # Licencia: CC BY 4.0 - https://ec.europa.eu/eurostat/web/main/help/copyright-notice
 # Cita obligatoria: Fuente: Eurostat, Comext
-# Recopilado por Observatorio de precios de cristalesparachimeneas.es - generado 2026-12-15T23:48:20+00:00
+# Recopilado por Observatorio de precios de cristalesparachimeneas.es - generado 2026-12-16T14:59:14+00:00
 date,value
 2004-01-01,1.3798
 2004-02-01,1.5132
@@ -252,14 +252,14 @@ date,value
 2024-05-01,17.9552
 2024-06-01,12.7561
 2024-07-01,12.5005
-2024-08-01,11.2651
+2024-08-01,11.265
 2024-09-01,11.1844
 2024-10-01,10.9641
 2024-11-01,10.0467
 2024-12-01,10.2087
-2025-01-01,12.5574
+2025-01-01,12.5342
 2025-02-01,11.0115
-2025-03-01,11.071
+2025-03-01,11.0707
 2025-04-01,21.2297
 2025-05-01,9.0205
 2025-06-01,9.1173
@@ -277,4 +277,5 @@ date,value
 2026-06-01,9.9449
 2026-07-01,10.6396
 2026-08-01,11.3302
-2026-09-01,16.5632
+2026-09-01,16.5298
+2026-10-01,16.54
