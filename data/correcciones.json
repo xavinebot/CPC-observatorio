@@ -328,6 +328,38 @@
    "antes": 0.4453,
    "despues": 0.4459,
    "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-17",
+   "serie": "hicp_electricidad_at",
+   "dato": "2026-10-01",
+   "antes": 156.1,
+   "despues": 156.11,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-17",
+   "serie": "hicp_gas_at",
+   "dato": "2026-10-01",
+   "antes": 243.43,
+   "despues": 240.63,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-17",
+   "serie": "pellet_granel_at",
+   "dato": "2026-06-01",
+   "antes": 0.4182,
+   "despues": 0.3883,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-17",
+   "serie": "pellet_granel_at",
+   "dato": "2026-10-01",
+   "antes": 0.4459,
+   "despues": 0.4453,
+   "motivo": "revision_fuente"
   }
  ]
 }
