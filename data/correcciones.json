@@ -360,6 +360,38 @@
    "antes": 0.4459,
    "despues": 0.4453,
    "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-18",
+   "serie": "ipri_electronica_fr",
+   "dato": "2026-10-01",
+   "antes": 106.1,
+   "despues": 106.0,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-18",
+   "serie": "ipri_tornilleria_fr",
+   "dato": "2026-08-01",
+   "antes": 117.1,
+   "despues": 118.4,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-18",
+   "serie": "ipri_tornilleria_fr",
+   "dato": "2026-09-01",
+   "antes": 119.1,
+   "despues": 119.9,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-18",
+   "serie": "ipri_tornilleria_fr",
+   "dato": "2026-10-01",
+   "antes": 119.5,
+   "despues": 120.4,
+   "motivo": "revision_fuente"
   }
  ]
 }
