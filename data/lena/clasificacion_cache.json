@@ -1519,5 +1519,23 @@
 "humedad_pct": 0,
 "seca": false,
 "_metodo": "claude"
+},
+"6864280030b4e28d": {
+"es_lena": true,
+"especie": "olivo",
+"kg": 350,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": false,
+"_metodo": "claude"
+},
+"493708dff6715c57": {
+"es_lena": true,
+"especie": "olivo",
+"kg": 600,
+"formato": "saca",
+"humedad_pct": 0,
+"seca": false,
+"_metodo": "claude"
 }
 }
