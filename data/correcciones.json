@@ -392,6 +392,22 @@
    "antes": 119.5,
    "despues": 120.4,
    "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-22",
+   "serie": "ipri_aparatos_domesticos_it",
+   "dato": "2026-10-01",
+   "antes": 126.1,
+   "despues": 126.2,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-22",
+   "serie": "ipri_electronica_it",
+   "dato": "2026-10-01",
+   "antes": 107.8,
+   "despues": 107.9,
+   "motivo": "revision_fuente"
   }
  ]
 }
