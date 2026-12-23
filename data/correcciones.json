@@ -408,6 +408,30 @@
    "antes": 107.8,
    "despues": 107.9,
    "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-23",
+   "serie": "ipri_vidrio_es",
+   "dato": "2026-09-01",
+   "antes": 126.935,
+   "despues": 126.936,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-23",
+   "serie": "ipri_vidrio_es",
+   "dato": "2026-10-01",
+   "antes": 127.19,
+   "despues": 127.189,
+   "motivo": "revision_fuente"
+  },
+  {
+   "fecha": "2026-12-23",
+   "serie": "ipri_siderurgia_es",
+   "dato": "2026-10-01",
+   "antes": 109.282,
+   "despues": 109.817,
+   "motivo": "revision_fuente"
   }
  ]
 }
