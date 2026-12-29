@@ -21,6 +21,9 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; CPC-Observatorio/0.1; +https://cri
 class Collector(_Base):
     name = "fr_fioul"
     min_records = 100
+    # Se avisa pasada una semana (Xavier, 29-dic-2026): el dato es semanal, la serie es oculta y su web deja de
+    # responder dos o tres dias a menudo (cuatro rachas en diciembre), siempre arreglandose sola.
+    avisar_tras = 8
 
     def fetch(self, *, backfill: bool = False) -> dict[str, list[tuple]]:
         html = http_get(PAGE, headers=UA).text

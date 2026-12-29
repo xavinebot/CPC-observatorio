@@ -227,6 +227,28 @@ def test_un_fallo_suelto_no_avisa_y_el_segundo_si(monkeypatch, sandbox):
     assert storage.load_state()["runs"][-1]["failures"] == ["roto"]
 
 
+def test_el_fioul_frances_solo_avisa_pasada_una_semana(monkeypatch, sandbox):
+    """Dato semanal, serie oculta y web que se cae a ratos: siete dias seguidos callan y el octavo avisa."""
+    from observatorio import runner
+    from observatorio.collectors.fr_fioul import Collector
+
+    def roto(self, *, backfill=False):
+        raise RuntimeError("la web no responde")
+
+    monkeypatch.setattr(Collector, "fetch", roto)
+    monkeypatch.setattr(runner, "stale_series", lambda: [])
+    monkeypatch.setattr(runner.contrast, "check_all", lambda: [])
+    enviados = []
+    monkeypatch.setattr(runner.alerts, "send", lambda *a, **k: enviados.append(a[0]) or True)
+
+    for _ in range(7):
+        runner.run(only=["fr_fioul"], publish_after=False, notify=True)
+    assert enviados == []
+    assert storage.load_state()["runs"][-1]["pasajeros"] == ["fr_fioul"]
+    runner.run(only=["fr_fioul"], publish_after=False, notify=True)
+    assert len(enviados) == 1 and "fr_fioul" in enviados[0]
+
+
 # ----------------------------------------------------------------- la leña, clasificando con reglas
 def test_el_resumen_avisa_si_la_leña_clasifica_sin_la_api(monkeypatch, tmp_path):
     """Si la clave de la API caduca, el indice de la leña se sigue publicando pero clasificando peor.

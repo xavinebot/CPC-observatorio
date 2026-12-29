@@ -21,6 +21,8 @@ class Collector:
     # si falla se anota en el resumen semanal pero NO se manda un aviso de incidencia ni se marca la ejecución en
     # rojo. Evita alarmas por algo que no rompe nada en la web.
     optional: bool = False
+    # Al cuantos fallos seguidos se avisa. Subirlo solo en una fuente que no se publica y cuyo dato cambia despacio.
+    avisar_tras: int = 2
 
     def fetch(self, *, backfill: bool = False) -> dict[str, list[tuple]]:
         raise NotImplementedError
