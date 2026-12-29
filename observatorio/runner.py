@@ -23,7 +23,7 @@ def run(only: list[str] | None = None, *, backfill: bool = False, publish_after:
     names = only or collectors.names()
     failures: list[tuple[str, str]] = []
     soft_failures: list[tuple[str, str]] = []
-    pasajeros: list[tuple[str, str]] = []   # primer fallo seguido: se apunta, no se avisa
+    pasajeros: list[tuple[str, str]] = []   # aun sin llegar a avisar_tras: se apunta, no se avisa
     added_total = 0
     quarantined: list[str] = []
     for name in names:
@@ -31,9 +31,11 @@ def run(only: list[str] | None = None, *, backfill: bool = False, publish_after:
         sstate = state["series"].setdefault(name, {})
         sstate["last_attempt"] = storage.now_iso()
         opcional = False
+        avisar_tras = 2
         try:
             col = collectors.get(name)
             opcional = getattr(col, "optional", False)
+            avisar_tras = getattr(col, "avisar_tras", 2)
             result = col.fetch(backfill=backfill)
             col.check(result)
         except Exception as e:  # noqa: BLE001 — cualquier fallo de la fuente se registra y se sigue
@@ -47,10 +49,11 @@ def run(only: list[str] | None = None, *, backfill: bool = False, publish_after:
             # en blanco, la nuestra sigue enseñando el ultimo dato bueno y al dia siguiente se recoge solo: no
             # hay nada que hacer, y el aviso solo enseña a no mirar los avisos. En cinco dias de septiembre de
             # 2026 hubo tres, los tres se arreglaron solos.
-            # Se avisa al SEGUNDO fallo seguido, que ya no es mala suerte. Y si una fuente fallara en dias
+            # Se avisa al SEGUNDO fallo seguido, que ya no es mala suerte (`avisar_tras` en el recolector lo
+            # retrasa para una fuente concreta). Y si una fuente fallara en dias
             # alternos sin llegar nunca a dos seguidos, lo caza el aviso de serie caducada, que mira el dato y
             # no la descarga. Los tropiezos quedan apuntados y salen en el resumen de los lunes.
-            if opcional or seguidos < 2:
+            if opcional or seguidos < avisar_tras:
                 (soft_failures if opcional else pasajeros).append((name, msg))
             else:
                 failures.append((name, msg))
