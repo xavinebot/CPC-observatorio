@@ -612,3 +612,18 @@ incrustable ni PNG y fuera de la imagen de la comparativa; tests en `tests/test_
 - **Granel desde enero de 2025**, cuando AIEL cambió su método (6 t a 50 km): nada antes, así que ninguna variación
   cruza el cambio. **Leña A1 desde enero de 2025** (la tabla de abril de 2024 es un panel de Looker Studio).
 - **La fecha**: AIEL da el mes de la medición («settembre 2026»); cada punto lleva ese mes (`native_freq="M"`).
+
+## 34. Leña en palet: el porte de una tienda iba aparte, y entra una tienda nueva (2 ene 2027)
+
+El índice decía «transporte incluido», pero Xavier comprobó en el carrito que **S2 cobra el porte aparte**: 142,78 € a
+Burgos y 113,74 € a Girona por un palet de 1.000 kg (IVA incluido). El mínimo publicado (0,26 €/kg) era leña sin porte.
+
+- **S2 se queda con su porte medido** (media, 128,26 €) y solo con palets de 1.000 kg: de otros pesos no sabemos el
+  porte. Se dice en la nota de la serie. Lo decidió Xavier en vez de quitar la tienda.
+- **Entra S7**, que incluye el envío y declara los kilos. Solo en palet: sus sacos llevan el envío dentro y esa serie es
+  sin portes.
+- **Los palets de sacos pequeños no cuentan**: son el formato de conveniencia, mucho más caro por kilo.
+- **Lo publicado hasta el 28-dic no cambia**: recalculado con el porte, el valor de todas las semanas sigue siendo 0,4622.
+- **Con cuatro tiendas la mediana es la media de las dos del medio**: el primer dato nuevo baja por el cambio de método,
+  no porque la leña haya bajado. Además, ya puede fallar una tienda sin perder la semana.
+- **Miradas y no incluidas:** tiendas que no declaran los kilos, que cobran el porte aparte o que solo reparten en su zona.

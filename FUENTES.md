@@ -174,12 +174,12 @@ por tonelada. Su permiso es "uso con cita" y revocable, así que se publica el �
 No existe ninguna fuente oficial del precio de la leña en España, y el IPC armonizado tampoco lo cubre. Es lo más
 diferenciador del observatorio y también lo más delicado.
 
-**Cómo se construye.** Una pasada semanal a cinco tiendas online españolas que publican precio, kilos y condiciones
+**Cómo se construye.** Una pasada semanal a seis tiendas online españolas que publican precio, kilos y condiciones
 de envío sin necesidad de pasar por el carrito. De cada tienda se toma una referencia representativa; el índice es
 la **mediana entre tiendas** (no entre referencias), para que una tienda con veinte productos no domine el dato. Se
 publican dos series, que no se mezclan nunca:
 
-- **Palet o saca de leña dura seca, 300 kg o más, con transporte a península incluido en el precio.** Es lo que
+- **Palet o saca de leña dura seca a granel, 500 kg o más (sin palets de sacos pequeños), con transporte a península incluido en el precio.** Es lo que
   compra una familia para la temporada.
 - **Saco pequeño de 8 a 25 kg, precio de tienda sin portes.** Formato de conveniencia, mucho más caro por kilo.
 
@@ -305,8 +305,8 @@ Connection la de 2025) y publica el resumen nacional como datos abiertos.
 ## 6. Lo que no se pudo verificar
 
 1. Las fechas exactas de los cambios del IVA de la leña (tomadas de resúmenes del sector, no del BOE).
-2. Si el palet de una de las tiendas de leña incluye realmente el porte en el precio visible (su texto dice "envíos
-   a toda la península" pero no lo afirma del precio).
+2. El porte exacto de la tienda de leña que lo cobra aparte: se suma la media de dos destinos mirados a mano en su
+   carrito el 2-ene-2027 (128,26 € por un palet de 1.000 kg, IVA incluido). Revisar en julio de 2027.
 3. Los datos italianos de gasóleo en la web del ministerio: su página necesita navegador y su interfaz responde
    con error de autorización. No hace falta: el mismo dato llega por el Boletín Petrolero.
 4. El histórico del mercado mayorista español antes de 2014 y el de OMIE antes de 2018.

@@ -46,14 +46,24 @@ STORES = [
      "pages": ["https://tiendabiomasa.com/lena/lenagranel.html", "https://tiendabiomasa.com/lena/lenaempaquetada.html"],
      "transport_included": True, "note": "envío gratis a península a partir de un palet (los sacos sueltos pagan envío)"},
     {"code": "S2", "home": "https://llenyespolinya.cat/", "kind": "woo_api", "category": "lena",
-     "transport_included": True, "note": "envíos a toda la península; confirmar que el precio del palet incluye el porte"},
+     "transport_included": False, "note": "el porte se paga aparte (ver PORTE_APARTE)"},
     {"code": "S3", "home": "https://xn--leasonline-u9a.com/", "kind": "woo_api", "search": "leña",
      "transport_included": True, "note": "envío gratuito a península"},
     {"code": "S4", "home": "https://tienda.ertasa.es/", "kind": "shopify",
      "transport_included": True, "note": "precios incluyen envío a península y Baleares; solo pino"},
     {"code": "S6", "home": "https://mipelletymas.com/", "kind": "woo_api", "search": "leña",
      "transport_included": False, "note": "precios con IVA; coste de envío no visible → solo serie 'saco'"},
+    {"code": "S7", "home": "https://lenaycarbon.es/", "kind": "woo_api", "search": "leña",
+     "transport_included": True, "solo_palet": True,
+     "note": "envío gratis a península, también en los sacos sueltos → no entra en la serie 'saco', que es sin portes"},
 ]
+
+# Tiendas que cobran el porte aparte: se suma lo que de verdad pide su carrito, mirado a mano (el programa no crea
+# carritos). Solo vale para el peso medido: con otro peso no sabemos el porte y la referencia no entra.
+# S2, palet de 1.000 kg, 2-ene-2027: 142,78 € (Burgos) y 113,74 € (Girona), IVA incluido → media 128,26 €.
+# Revisar a mano cada seis meses; próxima, julio de 2027.
+PORTE_APARTE = {"S2": {"kg": 1000.0, "eur": 128.26}}
+SOLO_PALET = {s["code"] for s in STORES if s.get("solo_palet")}
 
 
 # ----------------------------------------------------------------------------- utilidades
@@ -347,15 +357,25 @@ def aggregate(readings: list[dict], kind: str) -> dict:
         if not r.get("es_lena") or not r.get("kg"):
             continue
         kg = float(r["kg"])
+        precio = float(r["price"])
         if kind == "palet":
             if r.get("especie") not in HARDWOOD | {"mezcla"} or kg < MIN_KG_PALET or r.get("formato") not in ("palet", "saca"):
                 continue
-            if not r.get("transporte_incluido"):
+            if re.search(r"\bsacos\b", str(r.get("name", "")), re.I):
+                continue   # palet de sacos pequeños: es el formato caro de conveniencia, no leña a granel
+            porte = PORTE_APARTE.get(r["store"])
+            if porte:
+                if kg != porte["kg"]:
+                    continue
+                precio += porte["eur"]
+            elif not r.get("transporte_incluido"):
                 continue
         else:
+            if r["store"] in SOLO_PALET:
+                continue
             if kg < 8 or kg > 25 or r.get("formato") not in ("saco", "caja", "otro"):
                 continue
-        eur_kg = float(r["price"]) / kg
+        eur_kg = precio / kg
         if not (0.05 <= eur_kg <= 3.0):
             continue
         per_store.setdefault(r["store"], []).append(eur_kg)

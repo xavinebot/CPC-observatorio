@@ -469,11 +469,27 @@ def test_lena_mediana_entre_tiendas_no_entre_referencias():
     # la tienda S1 trae cinco referencias caras y las otras dos una barata cada una:
     # la mediana ENTRE TIENDAS no debe dejarse arrastrar por la tienda con más productos
     rs = [lectura(store="S1", price=p, name=f"a{p}") for p in (600, 610, 620, 630, 640)]
-    rs += [lectura(store="S2", price=260), lectura(store="S3", price=280)]
+    rs += [lectura(store="S4", price=260), lectura(store="S3", price=280)]
     agg = lena.aggregate(rs, "palet")
     assert agg["stores"] == 3 and agg["refs"] == 7
     assert agg["value"] == 0.28          # mediana de (0,62 · 0,26 · 0,28)
     assert agg["min"] == 0.26 and agg["max"] == 0.64
+
+
+def test_lena_suma_el_porte_de_la_tienda_que_lo_cobra_aparte():
+    rs = [lectura(store="S1", price=462), lectura(store="S3", price=663),
+          lectura(store="S2", price=295, transporte_incluido=False),
+          lectura(store="S2", price=135, kg=500, formato="saca", transporte_incluido=False)]   # porte desconocido
+    agg = lena.aggregate(rs, "palet")
+    assert agg["refs"] == 3 and agg["min"] == 0.4233 and agg["value"] == 0.462
+
+
+def test_lena_palet_de_sacos_fuera_y_s7_no_entra_en_saco():
+    rs = [lectura(store="S7", name="Big bag leña de encina 600 kg", kg=600, price=252.89, formato="saca"),
+          lectura(store="S7", name="Palet 50 sacos leña de encina 600kg", kg=600, price=368.45),
+          lectura(store="S7", name="Saco leña de encina 12 kg", kg=12, price=16.82, formato="saco")]
+    assert lena.aggregate(rs, "palet")["refs"] == 1
+    assert lena.aggregate(rs, "saco")["refs"] == 0
 
 
 def test_lena_exige_kilos_declarados_y_formato_grande():

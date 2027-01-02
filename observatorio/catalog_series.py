@@ -292,7 +292,7 @@ register(Serie(
     # 7 y no 8: adelantado una semana el 22 de octubre de 2026 por decisión de Xavier. Con siete lecturas
     # semanales la línea ya tiene sentido; la regla de los 8 era un margen, no un umbral de calidad.
     max_change_pct=20, kwh_per_unit=4.1, decimals=4, taxes_included=True, min_points=7,
-    notes="Mediana entre tiendas online españolas (una referencia representativa por tienda: encina, roble, olivo, haya). Transporte a domicilio incluido. Índice de elaboración propia; ver metodología."))
+    notes="Mediana entre tiendas online españolas (una referencia representativa por tienda: encina, roble, olivo, haya). Transporte a domicilio incluido; en una de las tiendas el porte se cobra aparte y se suma uno aproximado (media de dos destinos, enero de 2027). Índice de elaboración propia; ver metodología."))
 register(Serie(
     id="lena_saco_es",
     name=N("Leña en saco pequeño (8-25 kg), precio en tienda sin portes, con IVA",
