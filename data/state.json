@@ -1,37 +1,6 @@
 {
- "last_run": "2027-01-01T11:50:04+00:00",
+ "last_run": "2027-01-02T10:48:56+00:00",
  "runs": [
-  {
-   "added": 10902,
-   "collectors": [
-    "wob",
-    "cnmc_glp",
-    "eurostat_nrg",
-    "eurostat_nrg_ind",
-    "eurostat_hicp",
-    "eurostat_sts",
-    "ree",
-    "ine_ipc",
-    "ine_ipri",
-    "worldbank",
-    "comext",
-    "avebiom",
-    "pellets_eu",
-    "fr_fioul"
-   ],
-   "contrast_alerts": [
-    "Gasoleo FR: Boletin Petrolero de la UE frente al ministerio frances: 1.944 (2026-11-02) frente a 1.732 (2026-11-06), diferencia 10.9% (tolerancia 6.0%)"
-   ],
-   "failures": [],
-   "finished": "2026-11-10T11:44:57+00:00",
-   "pasajeros": [
-    "avebiom"
-   ],
-   "quarantined": [],
-   "soft_failures": [],
-   "stale": [],
-   "started": "2026-11-10T11:44:18+00:00"
-  },
   {
    "added": 10973,
    "collectors": [
@@ -1677,80 +1646,110 @@
    "soft_failures": [],
    "stale": [],
    "started": "2027-01-01T11:49:22+00:00"
+  },
+  {
+   "added": 11343,
+   "collectors": [
+    "wob",
+    "cnmc_glp",
+    "eurostat_nrg",
+    "eurostat_nrg_ind",
+    "eurostat_hicp",
+    "eurostat_sts",
+    "ree",
+    "ine_ipc",
+    "ine_ipri",
+    "worldbank",
+    "comext",
+    "avebiom",
+    "pellets_eu",
+    "fr_fioul",
+    "sdes_bois",
+    "ademe_bois",
+    "aiel"
+   ],
+   "contrast_alerts": [],
+   "failures": [],
+   "finished": "2027-01-02T10:48:56+00:00",
+   "pasajeros": [],
+   "quarantined": [],
+   "soft_failures": [],
+   "stale": [],
+   "started": "2027-01-02T10:48:12+00:00"
   }
  ],
  "series": {
   "ademe_bois": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:58+00:00",
+   "last_attempt": "2027-01-02T10:48:50+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:59+00:00"
+   "last_success": "2027-01-02T10:48:51+00:00"
   },
   "aiel": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:59+00:00",
+   "last_attempt": "2027-01-02T10:48:51+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:50:03+00:00"
+   "last_success": "2027-01-02T10:48:56+00:00"
   },
   "avebiom": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:45+00:00",
+   "last_attempt": "2027-01-02T10:48:38+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:49+00:00"
+   "last_success": "2027-01-02T10:48:41+00:00"
   },
   "cnmc_glp": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:25+00:00",
+   "last_attempt": "2027-01-02T10:48:16+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:27+00:00"
+   "last_success": "2027-01-02T10:48:17+00:00"
   },
   "comext": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:44+00:00",
+   "last_attempt": "2027-01-02T10:48:36+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:45+00:00"
+   "last_success": "2027-01-02T10:48:38+00:00"
   },
   "eurostat_hicp": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:28+00:00",
+   "last_attempt": "2027-01-02T10:48:18+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:29+00:00"
+   "last_success": "2027-01-02T10:48:19+00:00"
   },
   "eurostat_nrg": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:27+00:00",
+   "last_attempt": "2027-01-02T10:48:17+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:27+00:00"
+   "last_success": "2027-01-02T10:48:18+00:00"
   },
   "eurostat_nrg_ind": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:27+00:00",
+   "last_attempt": "2027-01-02T10:48:18+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:28+00:00"
+   "last_success": "2027-01-02T10:48:18+00:00"
   },
   "eurostat_sts": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:29+00:00",
+   "last_attempt": "2027-01-02T10:48:19+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:31+00:00"
+   "last_success": "2027-01-02T10:48:22+00:00"
   },
   "fr_fioul": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:54+00:00",
+   "last_attempt": "2027-01-02T10:48:47+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:56+00:00"
+   "last_success": "2027-01-02T10:48:49+00:00"
   },
   "ine_ipc": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:35+00:00",
+   "last_attempt": "2027-01-02T10:48:26+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:38+00:00"
+   "last_success": "2027-01-02T10:48:29+00:00"
   },
   "ine_ipri": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:38+00:00",
+   "last_attempt": "2027-01-02T10:48:29+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:44+00:00"
+   "last_success": "2027-01-02T10:48:36+00:00"
   },
   "lena": {
    "consecutive_failures": 0,
@@ -1760,33 +1759,33 @@
   },
   "pellets_eu": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:49+00:00",
+   "last_attempt": "2027-01-02T10:48:41+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:54+00:00"
+   "last_success": "2027-01-02T10:48:47+00:00"
   },
   "ree": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:31+00:00",
+   "last_attempt": "2027-01-02T10:48:22+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:35+00:00"
+   "last_success": "2027-01-02T10:48:26+00:00"
   },
   "sdes_bois": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:56+00:00",
+   "last_attempt": "2027-01-02T10:48:49+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:58+00:00"
+   "last_success": "2027-01-02T10:48:50+00:00"
   },
   "wob": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:22+00:00",
+   "last_attempt": "2027-01-02T10:48:12+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:25+00:00"
+   "last_success": "2027-01-02T10:48:16+00:00"
   },
   "worldbank": {
    "consecutive_failures": 0,
-   "last_attempt": "2027-01-01T11:49:44+00:00",
+   "last_attempt": "2027-01-02T10:48:36+00:00",
    "last_error": null,
-   "last_success": "2027-01-01T11:49:44+00:00"
+   "last_success": "2027-01-02T10:48:36+00:00"
   }
  },
  "telegram_offset": 0
